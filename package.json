@@ -41,6 +41,7 @@
   },
   "overrides": {
     "hono": "4.13.16",
-    "@hono/node-server": "1.19.18"
+    "@hono/node-server": "1.19.18",
+    "ws": "8.23.4"
   }
 }
